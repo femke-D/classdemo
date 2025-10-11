@@ -1,0 +1,43 @@
+femkedenoo@Femkes-MacBook-Air-2 helloworld % git init
+Reinitialized existing Git repository in /Users/femkedenoo/Documents/DevineS1J2/web3/helloworld/.git/
+femkedenoo@Femkes-MacBook-Air-2 helloworld % git add .
+femkedenoo@Femkes-MacBook-Air-2 helloworld % git commit -m "add hello world"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+femkedenoo@Femkes-MacBook-Air-2 helloworld % git remote add origin git@github.com:femke-D/classdemo.git
+error: remote origin already exists.
+femkedenoo@Femkes-MacBook-Air-2 helloworld % git push -u origin main
+branch 'main' set up to track 'origin/main'.
+Everything up-to-date
+femkedenoo@Femkes-MacBook-Air-2 helloworld % git remote -v
+origin  git@github.com:femke-D/classdemo.git (fetch)
+origin  git@github.com:femke-D/classdemo.git (push)
+femkedenoo@Femkes-MacBook-Air-2 helloworld % rm hello.txt
+femkedenoo@Femkes-MacBook-Air-2 helloworld % git add -u .
+femkedenoo@Femkes-MacBook-Air-2 helloworld % git commit -m "removed world file"
+[main 3288f86] removed world file
+ 1 file changed, 1 deletion(-)
+ delete mode 100644 hello.txt
+femkedenoo@Femkes-MacBook-Air-2 helloworld % echo "Demo repository" > README.md
+femkedenoo@Femkes-MacBook-Air-2 helloworld % git add .
+femkedenoo@Femkes-MacBook-Air-2 helloworld % git commit -m "added readme file"
+[main 6358e88] added readme file
+ 1 file changed, 1 insertion(+)
+ create mode 100644 README.md
+femkedenoo@Femkes-MacBook-Air-2 helloworld % git status
+On branch main
+Your branch is ahead of 'origin/main' by 2 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+femkedenoo@Femkes-MacBook-Air-2 helloworld % git push
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (5/5), 434 bytes | 434.00 KiB/s, done.
+Total 5 (delta 0), reused 0 (delta 0), pack-reused 0
+To github.com:femke-D/classdemo.git
+   9a3d90e..6358e88  main -> main
